@@ -1,0 +1,7 @@
+{
+  "campaign": "spec-rego",
+  "bounty": "desk-spec-rego-20261218",
+  "leaf": "rego-evaluator-core",
+  "language": "JavaScript",
+  "entry": "main.ts"
+}
